@@ -1,0 +1,4 @@
+Lỗi: Model model xen vào giữa EmployeeDto employee và BindingResult bindingResult.
+BindingResult luôn đứng sau @Valid hoặc @ModelAttribute.
+
+Vì không có nơi để chứa lỗi, Spring mặc định ném ra ngoại lệ MethodArgumentNotValidException hoặc BindException
